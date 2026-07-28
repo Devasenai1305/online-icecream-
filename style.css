@@ -1,0 +1,467 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap');
+
+/* =========================
+   RESET
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#FFF8F2;
+    color:#444;
+    overflow-x:hidden;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+header{
+    width:100%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#FFD6E8;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.navbar{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo{
+    font-family:'Pacifico',cursive;
+    font-size:32px;
+    color:#ff4f87;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+.navbar ul li{
+    margin-left:30px;
+}
+
+.navbar ul li a{
+    text-decoration:none;
+    color:#555;
+    font-weight:600;
+    transition:.3s;
+}
+
+.navbar ul li a:hover{
+    color:#ff4f87;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    width:90%;
+    margin:60px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:55px;
+    color:#ff4f87;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.hero button{
+    padding:14px 35px;
+    border:none;
+    background:#87CEFA;
+    color:white;
+    font-size:17px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.hero button:hover{
+    background:#ff4f87;
+    transform:scale(1.05);
+}
+
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:420px;
+    max-width:100%;
+    border-radius:30px;
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+section h2{
+    text-align:center;
+    color:#ff4f87;
+    font-size:40px;
+    margin-bottom:40px;
+    font-family:'Pacifico',cursive;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.cards{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.4s;
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+}
+
+.card h3{
+    color:#ff4f87;
+    margin-top:18px;
+}
+
+.card p{
+    padding:15px;
+    color:#666;
+}
+
+.price{
+    display:inline-block;
+    margin-bottom:20px;
+    color:#2196F3;
+    font-size:22px;
+    font-weight:bold;
+}
+/* =========================
+   TODAY'S SPECIAL
+========================= */
+
+.special{
+    padding:80px 10%;
+}
+
+.special-box{
+    background:linear-gradient(135deg,#FFD6E8,#CFEFFF,#F5E6FF);
+    padding:60px;
+    text-align:center;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.special-box h2{
+    margin-bottom:20px;
+}
+
+.special-box h3{
+    color:#ff4f87;
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.special-box p{
+    font-size:18px;
+    color:#555;
+    margin-bottom:25px;
+    line-height:1.8;
+}
+
+.special-box button{
+    background:#ff4f87;
+    color:white;
+    border:none;
+    padding:14px 35px;
+    font-size:17px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.special-box button:hover{
+    background:#87CEFA;
+    transform:scale(1.05);
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about{
+    width:90%;
+    margin:80px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.about-image{
+    flex:1;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.about-text{
+    flex:1;
+}
+
+.about-text h2{
+    text-align:left;
+    margin-bottom:20px;
+}
+
+.about-text p{
+    font-size:17px;
+    line-height:1.9;
+    color:#555;
+    margin-bottom:20px;
+}
+
+/* =========================
+   LOCATION
+========================= */
+
+.location{
+    width:90%;
+    margin:80px auto;
+    text-align:center;
+}
+
+.location p{
+    font-size:18px;
+    margin:10px 0;
+    color:#555;
+}
+
+.location iframe{
+    margin-top:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact{
+    width:90%;
+    margin:80px auto;
+}
+
+.contact form{
+    max-width:700px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:2px solid #FFD6E8;
+    border-radius:15px;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+}
+
+.contact input:focus,
+.contact textarea:focus{
+    border-color:#87CEFA;
+}
+
+.contact button{
+    width:100%;
+    background:#ff4f87;
+    color:white;
+    border:none;
+    padding:15px;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact button:hover{
+    background:#87CEFA;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    margin-top:80px;
+    background:#FFD6E8;
+    text-align:center;
+    padding:40px 20px;
+}
+
+footer h3{
+    font-family:'Pacifico',cursive;
+    color:#ff4f87;
+    font-size:32px;
+}
+
+footer p{
+    margin-top:10px;
+    color:#555;
+}
+
+.social-icons{
+    margin:20px 0;
+}
+
+.social-icons i{
+    font-size:28px;
+    color:#ff4f87;
+    margin:0 12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.social-icons i:hover{
+    color:#87CEFA;
+    transform:scale(1.2);
+}
+
+.copyright{
+    margin-top:20px;
+    font-size:14px;
+    color:#777;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width:900px){
+
+    .navbar{
+        flex-direction:column;
+    }
+
+    .navbar ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        margin-top:15px;
+    }
+
+    .navbar ul li{
+        margin:10px;
+    }
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+
+    .hero-text h1{
+        font-size:40px;
+    }
+
+    .hero-image img{
+        width:320px;
+        margin-bottom:30px;
+    }
+
+    .about{
+        flex-direction:column;
+    }
+
+    .about-text h2{
+        text-align:center;
+    }
+
+    .special-box{
+        padding:40px 25px;
+    }
+
+    section h2{
+        font-size:32px;
+    }
+}
+
+/* =========================
+   SCROLL ANIMATION
+========================= */
+
+.card,
+.special-box,
+.about-image,
+.about-text,
+.location,
+.contact form{
+    animation:fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
